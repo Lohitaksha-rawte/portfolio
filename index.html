@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lohitaksha Rawte | Java Full Stack Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#" class="brand">Lohitaksha<span>.dev</span></a>
+            <ul class="nav-links">
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="theme-btn" id="themeToggle">☀️ Light</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- HERO -->
+        <section class="hero">
+            <span class="status-badge">Open to Java Full Stack Roles & Internships</span>
+            <h1>Hi, I'm <span>Lohitaksha Rawte</span><br>Java Full Stack Developer</h1>
+            <p>
+                Passionate software engineer focused on building clean, scalable backend and web applications using
+                Java, Spring Boot, MySQL, HTML, CSS, JavaScript, and modern cloud fundamentals.
+                Open to opportunities in Indore, Bengaluru, Nagpur, and across India.
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">View My Projects</a>
+                <a href="#contact" class="btn btn-outline">Hire Me</a>
+                <button class="btn btn-outline" id="copyEmailBtn">Copy Email</button>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills">
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-subtitle">Core technologies and tools I work with.</p>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Languages & Core</h3>
+                    <div class="tags">
+                        <span class="tag">Java</span>
+                        <span class="tag">OOP</span>
+                        <span class="tag">DSA</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">SQL</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h3>Frontend</h3>
+                    <div class="tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">Responsive UI</span>
+                        <span class="tag">React</span>
+                        <span class="tag">Angular</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h3>Backend & Database</h3>
+                    <div class="tags">
+                        <span class="tag">Spring Boot</span>
+                        <span class="tag">REST APIs</span>
+                        <span class="tag">MySQL</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h3>Cloud & Tools</h3>
+                    <div class="tags">
+                        <span class="tag">Microsoft Azure (AZ-900)</span>
+                        <span class="tag">Git & GitHub</span>
+                        <span class="tag">IntelliJ IDEA</span>
+                        <span class="tag">VS Code</span>
+                        <span class="tag">Vercel</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects">
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">Filter by category to explore my work.</p>
+
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                <button class="filter-btn" data-filter="frontend">Frontend</button>
+                <button class="filter-btn" data-filter="java">Java & DSA</button>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid"></div>
+        </section>
+
+        <!-- CERTIFICATIONS -->
+        <section id="certifications">
+            <h2 class="section-title">Certifications</h2>
+            <p class="section-subtitle">Verified credentials and continuous learning.</p>
+            <div class="certs-grid">
+                <div class="cert-card">
+                    <h4>Microsoft Azure Fundamentals (AZ-900)</h4>
+                    <p>Microsoft Certified • Cloud concepts, Azure services, security & pricing</p>
+                </div>
+                <div class="cert-card">
+                    <h4>Foundations of Prompt Engineering</h4>
+                    <p>AWS Training & Certification • August 2026</p>
+                </div>
+                <div class="cert-card">
+                    <h4>Spark 5.0: Java Full Stack Development</h4>
+                    <p>CodeForSuccess • Ongoing (Java, Spring Boot, DSA, Frontend & DB)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Looking for a dedicated Java Full Stack Developer or Intern? Let's connect.</p>
+            <div class="contact-box">
+                <div>
+                    <h3 style="margin-bottom: 12px;">Let's build something great together</h3>
+                    <p style="color: var(--text-muted); font-size: 14px; margin-bottom: 20px;">
+                        I'm actively applying for entry-level Software Engineer, Java Developer, and Full Stack Internship roles.
+                    </p>
+                    <p style="font-size: 14px; margin-bottom: 8px;"><strong>Location:</strong> Bhopal, Madhya Pradesh, India</p>
+                    <p style="font-size: 14px; margin-bottom: 8px;"><strong>Open to Relocate:</strong> Indore, Bengaluru, Nagpur, All India</p>
+                    <p style="font-size: 14px;"><strong>Email:</strong> <span id="emailText">lohitaksha.rawte@example.com</span></p>
+                </div>
+
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="senderName" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="senderEmail" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="senderMessage" rows="4" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Lohitaksha Rawte. Built with HTML, CSS & Vanilla JavaScript.</p>
+    </footer>
+
+    <div id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
